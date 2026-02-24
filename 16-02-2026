@@ -1,4 +1,7 @@
-* class ListNode {
+LeetCode 142 LinkedList Cycle 2
+/**
+ * Definition for singly-linked list.
+ * class ListNode {
  *     int val;
  *     ListNode next;
  *     ListNode(int x) {
